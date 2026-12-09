@@ -1,0 +1,2 @@
+# Salon preview
+Render Static Site: branch salon-preview, publish directory salon-preview, no build required. Preview is noindex. Form intentionally disabled until HTTPS n8n endpoint, validation, rate limiting and storage/email routing are configured and tested. Do not place credentials or customer data in this public repo. WhatsApp requires a verified business number. Booking is simulated. No paid service required for static preview.
